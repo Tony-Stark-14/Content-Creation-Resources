@@ -1,6 +1,10 @@
 # Content Creation Resources
 
-A curated collection of visual directions, motion references, and short-form vertical video (`9:16`) templates for content creation.
+A curated collection of visual directions, motion references, agent skills, and short-form vertical video (`9:16`) templates for content creation.
+
+## Skills
+
+- **[Instagram Reel Downloader](skills/instagram-reel-downloader/SKILL.md)** ([README](skills/instagram-reel-downloader/README.md)): Download public Instagram Reels or video posts from any channel handle, profile URL, or direct Reel/post URL with `/reels/` topic filtering, vertical width-based format selection (`720p`/`1080p`), APFS disk-space safety guards, and `ffprobe` verification.
 
 ## Five Reel Styles (`Reel-styles.html`)
 

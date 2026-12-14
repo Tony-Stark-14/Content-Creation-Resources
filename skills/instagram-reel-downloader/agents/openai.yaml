@@ -1,0 +1,6 @@
+interface:
+  display_name: Instagram Reel Downloader
+  short_description: Download public Instagram Reels from any channel or post URL
+  default_prompt: Use $instagram-reel-downloader to discover and download public Instagram Reels matching my topic from this channel or URL.
+policy:
+  allow_implicit_invocation: true
